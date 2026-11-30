@@ -1,0 +1,3 @@
+[submodule "web_tech"]
+	path = web_tech
+	url = https://github.com/agrimshrestha123/web_tech.git
