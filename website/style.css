@@ -1,12 +1,12 @@
 #navbar {
   height: 80px;
   width: 100%;
-  background-color: rgb(64, 120, 7);
+  background-color:green;
   text-align: center;
 }
 #navbar a {
-  background-color: rgb(64, 120, 7);
-  color: #f2cc77;
+  background-color:green;
+  color: #ffffff;
   text-decoration: none;
   font-size: 32px;
   display: inline-block;
@@ -15,7 +15,7 @@
 }
 #navbar a:hover {
   color: black;
-  background-color: red;
+  background-color: rgb(94, 243, 144);
 }
 
 #slider {
@@ -31,8 +31,8 @@
 }
 
 #left img {
-  width: 275%;
-  height: 451px;
+  width: 100%;
+  height: 450px;
   object-fit: cover;
 }
 
@@ -108,7 +108,7 @@
     border-radius: 5px;
 }
 .container{
-  background-color: green;
+  background-color: rgb(115, 158, 115);
   height: 500px;
   width: 100%;
   align-items: center;
@@ -116,20 +116,28 @@
   display: flex;
 }
 #login_form{
-  background-color: rgb(115, 158, 115);
-  width: 300px;
-  height: 300px;
-padding: 20px;
-border-radius: 15px;
+  background-color: green;
+  width: 400px;
+  height: 400px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 3px 3px 15px white;
+  border-top: 5px solid black;
 }
 #login_form input{
   margin-top: 25px;
   padding: 20px;
-
+  border-radius: 20px;
 }
 #login_form label{
   display: inline-block;
   width: 100px;
+  color: white;
+}
+.title{
+  display: inline-block;
+  background-color: rgb(11, 75, 0);
+  width: 100%;
   color: white;
 }
 #submit_btn{
@@ -147,4 +155,8 @@ border-radius: 15px;
   display:flex;
 width: 100%;
 border: 2px solid white;
+}
+#horizon{
+  color: green;
+  background-color: green;
 }
