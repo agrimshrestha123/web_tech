@@ -1,0 +1,162 @@
+#navbar {
+  height: 80px;
+  width: 100%;
+  background-color:green;
+  text-align: center;
+}
+#navbar a {
+  background-color:green;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 32px;
+  display: inline-block;
+  margin-left: 50px;
+  padding: 20px;
+}
+#navbar a:hover {
+  color: black;
+  background-color: rgb(94, 243, 144);
+}
+
+#slider {
+  height: 450px;
+  width: 100%;
+  background-color: #e5e3e3;
+  display: flex;
+}
+
+#left {
+  width: 150%;
+  background-color: rgb(111, 105, 44);
+}
+
+#left img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+#right {
+  width: 100%;
+  /* background-color: blue; */
+}
+
+#top {
+  /* background-color: red; */
+  width: 100%;
+  height: 50%;
+  display: flex;
+}
+
+#bottom {
+  background-color: #f2cc77;
+  height: 50%; 
+  width: 100%;
+}
+
+#top1{
+    background-color: green;
+    width: 100%;
+}
+#top2{
+    background-color: purple;
+    width: 100%;
+}
+
+.feature_product{
+    display: flex;
+    width:100%;
+    border: 2px solid rgb(212, 10, 10);
+    margin-top: 5px;
+}
+
+.product{
+    height: 300px;
+    width: 25%;
+    border: 1 solid green;
+    margin-left: 5px;
+    border-radius: 5px;
+}
+
+.product span{
+    display: block;
+}
+
+.product img {
+    height: 200px;
+}
+
+.product #title{
+    background-color: rgb(19, 199, 199);
+    padding: 5px;
+}
+
+.feature_product img {
+    height: 200px;
+}
+
+.feature_product span {
+    display: block;
+}
+
+
+.product{
+    height: 300px;
+    width: 25%;
+    border: 1 solid green;
+    margin-left: 5px;
+    border-radius: 5px;
+}
+.container{
+  background-color: rgb(115, 158, 115);
+  height: 500px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+#login_form{
+  background-color: green;
+  width: 400px;
+  height: 400px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 3px 3px 15px white;
+  border-top: 5px solid black;
+}
+#login_form input{
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 20px;
+}
+#login_form label{
+  display: inline-block;
+  width: 100px;
+  color: white;
+}
+.title{
+  display: inline-block;
+  background-color: rgb(11, 75, 0);
+  width: 100%;
+  color: white;
+}
+#submit_btn{
+  width: 150px;
+  background-color: #ddd;
+  border: 1px solid grey;
+  border-radius: 25px;
+
+}
+#submit_btn:hover{
+  background-color: green;
+  cursor: pointer;
+}
+#feature_product{
+  display:flex;
+width: 100%;
+border: 2px solid white;
+}
+#horizon{
+  color: green;
+  background-color: green;
+}
